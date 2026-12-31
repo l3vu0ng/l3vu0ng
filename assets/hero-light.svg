@@ -166,7 +166,6 @@
   <!-- LAYER 2: ULTRA-TRANSLUCENT APPLE LIQUID GLASS HEROCARD -->
   <g>
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-bg)" fill-opacity="0.96" />
-    <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#glass-sheen)" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-grain)" />
     <!-- Subtle neutral v1.0 hairline border (no colored rim) -->
     <rect x="16.5" y="18.5" width="819" height="203" rx="25.5" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1" />
