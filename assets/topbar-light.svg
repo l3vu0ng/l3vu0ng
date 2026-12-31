@@ -82,8 +82,7 @@
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-ambient)" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-sheen)" />
   </g>
-  <line x1="48" y1="2" x2="804" y2="2" stroke="url(#tb-top-spec)" stroke-width="1.1" />
-  <rect x="16.6" y="1.6" width="818.8" height="52.8" rx="16.4" stroke="url(#tb-rim)" stroke-width="1.15" />
+  <rect x="16.5" y="1.5" width="819" height="53" rx="16.5" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1" />
 
   <!-- LEFT: Apple Music Playback Controls (Prev · Play · Next) -->
   <g transform="translate(46, 28)">
