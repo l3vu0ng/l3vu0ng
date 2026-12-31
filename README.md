@@ -10,7 +10,13 @@
   <a href="https://linkedin.com/in/l3vu0ng"><img src="./assets/icons/linkedin.svg" width="22" height="22" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:volevuong2006@gmail.com"><img src="./assets/icons/gmail.svg" width="22" height="22" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://facebook.com/l3vu0ng"><img src="./assets/icons/facebook.svg" width="22" height="22" alt="Facebook" /></a>
 </p>
 
-## Selected Releases
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/topbar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/topbar-light.svg" />
+    <img alt="Selected Releases" src="./assets/topbar-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://ticketscenter.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-01-light.svg" /><img alt="01 TicketsCenter — Live Demo, 24 screens. Event ticketing with OTP auth, payOS, and QR check-in. Stack: Next.js 15, PostgreSQL, Playwright." src="./assets/card-01-dark.svg" width="262" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/l3vu0ng/PhongVu-AI-Sales-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-02-light.svg" /><img alt="02 PhongVu AI Agent — GenAI, 6 tool types. RAG discovery, image search, and guided checkout. Stack: Next.js, LangGraph, Supabase." src="./assets/card-02-dark.svg" width="262" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/l3vu0ng/HousePricePrediction"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-03-light.svg" /><img alt="03 HousePricePrediction — AWS ML, 66% RMSE reduction. SageMaker XGBoost ($87.3k to $29.9k RMSE), 26 unit tests. Stack: Python, SageMaker, CloudFormation IaC." src="./assets/card-03-dark.svg" width="262" /></picture></a>
