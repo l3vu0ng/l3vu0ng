@@ -7,6 +7,11 @@
     <clipPath id="card-02-art-clip">
       <rect x="13" y="18" width="242" height="220" rx="14" />
     </clipPath>
+    <linearGradient id="card-02-frost-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D7ECFE" />
+      <stop offset="55%" stop-color="#E4F3FF" />
+      <stop offset="100%" stop-color="#F4FAFF" />
+    </linearGradient>
     <pattern id="card-02-frost-grain" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect x="0" y="0" width="1" height="1" fill="#0F172A" fill-opacity="0.025" />
       <rect x="2" y="2" width="1" height="1" fill="#0F172A" fill-opacity="0.02" />
@@ -15,9 +20,9 @@
       <feGaussianBlur stdDeviation="28" />
     </filter>
     <linearGradient id="card-02-glass-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.68" />
-      <stop offset="46%" stop-color="#FFFFFF" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.44" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.50" />
+      <stop offset="46%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.26" />
     </linearGradient>
     <linearGradient id="card-02-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94" />
@@ -40,8 +45,8 @@
         animation: glow-breath 7s ease-in-out -2.3s infinite alternate;
       }
       @keyframes glow-breath {
-        0%   { opacity: 0.30; }
-        100% { opacity: 0.44; }
+        0%   { opacity: 0.16; }
+        100% { opacity: 0.26; }
       }
       .sheen-sweep {
         animation: sweep 9.5s ease-in-out -3.2s infinite;
@@ -81,7 +86,7 @@
     <!-- Ambient breathing color bleed from album cover -->
     <image class="ambient-glow" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUX/wAARCABAAEADASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAAAgQBAwYFAAf/xAAxEAABBAEBBgQFAwUAAAAAAAABAAIDBBESBQYTIVFxIjEyQgdBYYGRFCRigqHB4fD/xAAYAQADAQEAAAAAAAAAAAAAAAAAAgMBBP/EAB4RAAMBAQABBQAAAAAAAAAAAAABAhESAyEiMUFR/9oADAMBAAIRAxEAPwD56Qq3BGXKtxTGFblWVY4oCgCsoSjKEoABQiKEoAdL0Jcq9S9lADFatPdsNgrRukleeTW/9yC3mxN0odnNNi3ontNGf4Rn6dT9VTuHQc/ZdizhrQ6XGs+ZwByH3K6Nva9ejWcbLyXO9MTfMp+ROtZmLW77bwdJA9kcp5g+13fp3WXsQS1ZnQzsLJG+bStfVD27OlsVy4gyNGgg8ueVfv1siSps6Cdwa4CUYe0fJwPJN5JSSf6LFN6YNQVJUKRUc4BUcEp8tCHh58iPygDW7t7RbW2DXhhkHEjc5zxjJaSenbCXvbt2P0Z2m2XjxvedYxh4Pbp2WdhhsxPEkGoOHuatbsreoisKdv8Abk+UzfST/hdE8te4hUvdk6Owt2bl6vWksaqtZjtYAHif05dO6a+IsdevuxNFLOxskr2OijcfE4h3PA6YylLvxGlpVDToNbasNGkWH+lvYe4/27r59tGe3etvsX53TTv9T3uyf9dlPyU7elJSlYjllijSmC0BAQpjnUdhCHgeTAe684qonmt0wbityMd4HMb9AMrsRxvnoueZnnnh7NDWtA7rPxE55flOyWzwGxNOGg57q0fD1krXqsOi3Z9IQmQSkuHsGSfsUvat1+EGjijSMDQ4HH2IS7LHgxlJWnB5z80qtL6H50Wnm1E6ZHf1NCXLndQUTjnz5oMKbYyWH//Z" x="-20" y="-12" width="308" height="408" preserveAspectRatio="xMidYMid slice" filter="url(#card-02-glow-blur)" />
     <!-- Ultra-translucent liquid glass base & sheen -->
-    <rect x="1" y="6" width="266" height="372" rx="22" fill="#F2F6FB" fill-opacity="0.68" />
+    <rect x="1" y="6" width="266" height="372" rx="22" fill="url(#card-02-frost-bg)" fill-opacity="0.90" />
     <rect x="1" y="6" width="266" height="372" rx="22" fill="url(#card-02-glass-sheen)" />
     <rect x="1" y="6" width="266" height="372" rx="22" fill="url(#card-02-frost-grain)" />
     <!-- Diagonal sweeping specular reflection -->

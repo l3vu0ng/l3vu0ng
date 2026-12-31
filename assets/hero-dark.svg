@@ -7,6 +7,11 @@
     <clipPath id="sleeve-clip">
       <rect x="634" y="58" width="124" height="124" rx="14" />
     </clipPath>
+    <linearGradient id="hero-frost-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#123156" />
+      <stop offset="50%" stop-color="#0F2542" />
+      <stop offset="100%" stop-color="#0B1B30" />
+    </linearGradient>
     <pattern id="hero-frost-grain" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect x="0" y="0" width="1" height="1" fill="#FFFFFF" fill-opacity="0.035" />
       <rect x="2" y="2" width="1" height="1" fill="#FFFFFF" fill-opacity="0.028" />
@@ -52,7 +57,7 @@
     </linearGradient>
     <linearGradient id="glass-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.02" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
     </linearGradient>
     <linearGradient id="glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -158,7 +163,7 @@
 
   <!-- LAYER 2: ULTRA-TRANSLUCENT APPLE LIQUID GLASS HEROCARD -->
   <g>
-    <rect x="16" y="18" width="820" height="204" rx="26" fill="#141A24" fill-opacity="0.70" />
+    <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-bg)" fill-opacity="0.86" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#glass-sheen)" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-grain)" />
     <!-- Subtle inner aurora refraction leaking through the frosted glass -->

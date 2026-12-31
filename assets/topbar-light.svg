@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="56" viewBox="0 0 852 56" fill="none" role="img" aria-label="Selected Releases — 3 Tracks">
   <defs>
+    <linearGradient id="tb-frost-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D7ECFE" />
+      <stop offset="55%" stop-color="#E4F3FF" />
+      <stop offset="100%" stop-color="#F4FAFF" />
+    </linearGradient>
     <pattern id="tb-frost-grain" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect x="0" y="0" width="1" height="1" fill="#0F172A" fill-opacity="0.025" />
       <rect x="2" y="2" width="1" height="1" fill="#0F172A" fill-opacity="0.02" />
@@ -12,9 +17,9 @@
       <rect x="246" y="8" width="360" height="40" rx="11" />
     </clipPath>
     <linearGradient id="tb-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
-      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.46" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.50" />
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.26" />
     </linearGradient>
     <linearGradient id="tb-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94" />
@@ -82,7 +87,7 @@
 
   <!-- Outer Liquid Glass TopBar (flush with HeroCard x=16, w=820) -->
   <g clip-path="url(#tb-clip)">
-    <rect x="16" y="1" width="820" height="54" rx="17" fill="#F2F6FB" fill-opacity="0.72" />
+    <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-bg)" fill-opacity="0.92" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-ambient)" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-sheen)" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-grain)" />
@@ -129,7 +134,7 @@
     <!-- Volume track & thumb -->
     <rect x="714" y="26.5" width="56" height="3" rx="1.5" fill="#0F172A" fill-opacity="0.14" />
     <rect x="714" y="26.5" width="40" height="3" rx="1.5" fill="#475569" fill-opacity="0.85" />
-    <circle cx="754" cy="28" r="4.5" fill="#0F172A" stroke="#F2F6FB" stroke-opacity="0.35" stroke-width="0.8" />
+    <circle cx="754" cy="28" r="4.5" fill="#0F172A" stroke="url(#tb-frost-bg)" stroke-opacity="0.35" stroke-width="0.8" />
     <!-- Queue / Shelf icon -->
     <line x1="788" y1="23" x2="804" y2="23" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="28" x2="804" y2="28" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />
