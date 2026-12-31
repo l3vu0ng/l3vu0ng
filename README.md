@@ -2,13 +2,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
-    <img alt="Võ Lê Vương (@l3vu0ng) — Full-Stack TypeScript, GenAI and Cloud ML. Ho Chi Minh City, open to internships." src="./assets/hero-dark.png" width="100%" />
+    <img alt="Võ Lê Vương (@l3vu0ng) — Full-Stack Developer. Ho Chi Minh City, open to internships." src="./assets/hero-dark.png" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/l3vu0ng/TicketsCenter">TicketsCenter Source ↗</a> ·
-  <a href="mailto:volevuong2006@gmail.com">volevuong2006@gmail.com</a>
+  <a href="https://linkedin.com/in/l3vu0ng"><img src="./assets/icons/linkedin.svg" width="22" height="22" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:volevuong2006@gmail.com"><img src="./assets/icons/gmail.svg" width="22" height="22" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://facebook.com/l3vu0ng"><img src="./assets/icons/facebook.svg" width="22" height="22" alt="Facebook" /></a>
 </p>
 
 ## Selected Releases
