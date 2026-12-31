@@ -8,9 +8,9 @@
       <rect x="246" y="8" width="360" height="40" rx="11" />
     </clipPath>
     <linearGradient id="tb-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.80" />
-      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.52" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.40" />
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.20" />
     </linearGradient>
     <linearGradient id="tb-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94" />
@@ -78,7 +78,7 @@
 
   <!-- Outer Liquid Glass TopBar (flush with HeroCard x=16, w=820) -->
   <g clip-path="url(#tb-clip)">
-    <rect x="16" y="1" width="820" height="54" rx="17" fill="#FFFFFF" fill-opacity="0.56" />
+    <rect x="16" y="1" width="820" height="54" rx="17" fill="#F8F9FB" fill-opacity="0.88" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-ambient)" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-sheen)" />
   </g>
@@ -125,7 +125,7 @@
     <!-- Volume track & thumb -->
     <rect x="714" y="26.5" width="56" height="3" rx="1.5" fill="#0F172A" fill-opacity="0.14" />
     <rect x="714" y="26.5" width="40" height="3" rx="1.5" fill="#475569" fill-opacity="0.85" />
-    <circle cx="754" cy="28" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.8" />
+    <circle cx="754" cy="28" r="4.5" fill="#0F172A" stroke="#F8F9FB" stroke-opacity="0.35" stroke-width="0.8" />
     <!-- Queue / Shelf icon -->
     <line x1="788" y1="23" x2="804" y2="23" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="28" x2="804" y2="28" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />

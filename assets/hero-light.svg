@@ -47,9 +47,9 @@
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.0" />
     </linearGradient>
     <linearGradient id="glass-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75" />
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.52" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.40" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.20" />
     </linearGradient>
     <linearGradient id="glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
@@ -154,7 +154,7 @@
 
   <!-- LAYER 2: ULTRA-TRANSLUCENT APPLE LIQUID GLASS HEROCARD -->
   <g>
-    <rect x="16" y="18" width="820" height="204" rx="26" fill="#FFFFFF" fill-opacity="0.42" />
+    <rect x="16" y="18" width="820" height="204" rx="26" fill="#F8F9FB" fill-opacity="0.90" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#glass-sheen)" />
     <!-- Subtle inner aurora refraction leaking through the glass -->
     <g clip-path="url(#hero-clip)" opacity="0.22">
