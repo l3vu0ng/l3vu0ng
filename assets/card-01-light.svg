@@ -40,6 +40,41 @@
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
+    <filter id="card-01-frost-glow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="288" height="404">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <radialGradient id="card-01-frost-tl-mist" cx="1" cy="6" r="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.26" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="70%" stop-color="#7DD3FC" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="card-01-frost-br-mist" cx="267" cy="378" r="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.26" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="70%" stop-color="#7DD3FC" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="card-01-ice-facet-tl" x1="1" y1="6" x2="104" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.70" />
+      <stop offset="52%" stop-color="#BAE6FD" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="card-01-ice-facet-br" x1="267" y1="378" x2="162" y2="298" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.70" />
+      <stop offset="52%" stop-color="#BAE6FD" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="card-01-frost-rim-tl" x1="1" y1="6" x2="116" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.80" />
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="card-01-frost-rim-br" x1="267" y1="378" x2="150" y2="282" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.80" />
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
+    </linearGradient>
     <style>
       .ambient-glow {
         animation: glow-breath 7s ease-in-out 0s infinite alternate;
@@ -75,8 +110,27 @@
         0%, 100% { opacity: 1; }
         50%      { opacity: 0.4; }
       }
+      .frost-glint-1 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 4.2s ease-in-out -0.0s infinite;
+      }
+      .frost-glint-2 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 5.4s ease-in-out -1.6s infinite;
+      }
+      .frost-glint-3 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 4.8s ease-in-out -2.9s infinite;
+      }
+      @keyframes f-twinkle {
+        0%, 100% { opacity: 0.35; transform: scale(0.85); }
+        50%      { opacity: 0.98; transform: scale(1.15); }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .ambient-glow, .sheen-sweep, .eq-bar, .live-dot { animation: none; }
+        .ambient-glow, .sheen-sweep, .eq-bar, .live-dot, .frost-glint-1, .frost-glint-2, .frost-glint-3 { animation: none; }
       }
     </style>
   </defs>
@@ -90,6 +144,37 @@
     <rect x="1" y="6" width="266" height="372" rx="22" fill="url(#card-01-frost-grain)" />
     <!-- Diagonal sweeping specular reflection -->
     <rect class="sheen-sweep" x="0" y="-20" width="90" height="430" fill="url(#card-01-sweep-grad)" />
+    <!-- FREEZING / FROST EFFECT: Top-left & bottom-right corners -->
+    <circle cx="1" cy="6" r="128" fill="url(#card-01-frost-tl-mist)" />
+    <circle cx="267" cy="378" r="132" fill="url(#card-01-frost-br-mist)" />
+    <g>
+      <polygon points="1,6 108,6 76,22 52,20 34,42 18,68 10,96 1,116" fill="url(#card-01-ice-facet-tl)" />
+      <polygon points="1,6 74,6 48,26 28,24 15,52 1,78" fill="#FFFFFF" fill-opacity="0.46" stroke="#0284C7" stroke-opacity="0.28" stroke-width="0.65" />
+      <polygon points="1,6 46,6 30,30 14,44 1,52" fill="#FFFFFF" fill-opacity="0.68" stroke="#0EA5E9" stroke-opacity="0.38" stroke-width="0.7" />
+      <polygon points="32,6 86,6 64,20 44,16" fill="#BAE6FD" fill-opacity="0.40" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="0.6" />
+      <polygon points="1,36 22,30 16,60 1,80" fill="#BAE6FD" fill-opacity="0.40" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="0.6" />
+      <polygon points="56,6 102,6 80,15 62,14" fill="#FFFFFF" fill-opacity="0.36" />
+      <g fill="none" stroke="#0284C7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 4 10 L 42 36 M 18 19 L 22 10 M 28 26 L 34 19 M 34 30 L 26 33" stroke-width="0.85" stroke-opacity="0.42" />
+        <path d="M 14 7 L 70 19 M 34 11 L 40 6 M 48 14 L 54 8 M 58 16 L 49 23" stroke-width="0.72" stroke-opacity="0.34" />
+        <path d="M 3 24 L 22 68 M 10 38 L 3 42 M 15 50 L 23 47 M 18 58 L 11 64" stroke-width="0.72" stroke-opacity="0.34" />
+        <path d="M 6 12 L 28 48 M 16 28 L 24 27 M 22 39 L 15 43" stroke-width="0.65" stroke-opacity="0.26" />
+      </g>
+    </g>
+    <g>
+      <polygon points="267,378 160,378 192,362 216,364 234,342 250,316 258,288 267,268" fill="url(#card-01-ice-facet-br)" />
+      <polygon points="267,378 194,378 220,358 240,360 253,332 267,306" fill="#FFFFFF" fill-opacity="0.46" stroke="#0284C7" stroke-opacity="0.28" stroke-width="0.65" />
+      <polygon points="267,378 222,378 238,354 254,340 267,332" fill="#FFFFFF" fill-opacity="0.68" stroke="#0EA5E9" stroke-opacity="0.38" stroke-width="0.7" />
+      <polygon points="236,378 182,378 204,364 224,368" fill="#BAE6FD" fill-opacity="0.40" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="0.6" />
+      <polygon points="267,348 246,354 252,324 267,304" fill="#BAE6FD" fill-opacity="0.40" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="0.6" />
+      <polygon points="212,378 166,378 188,369 206,370" fill="#FFFFFF" fill-opacity="0.36" />
+      <g fill="none" stroke="#0284C7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 264 374 L 226 348 M 250 365 L 246 374 M 240 358 L 234 365 M 234 354 L 242 351" stroke-width="0.85" stroke-opacity="0.42" />
+        <path d="M 254 377 L 198 365 M 234 373 L 228 378 M 220 370 L 214 376 M 210 368 L 219 361" stroke-width="0.72" stroke-opacity="0.34" />
+        <path d="M 265 360 L 246 316 M 258 346 L 265 342 M 253 334 L 245 337 M 250 326 L 257 320" stroke-width="0.72" stroke-opacity="0.34" />
+        <path d="M 262 372 L 240 336 M 252 356 L 244 357 M 246 345 L 253 341" stroke-width="0.65" stroke-opacity="0.26" />
+      </g>
+    </g>
   </g>
 
   <!-- Album Cover Artwork Frame -->
@@ -126,4 +211,36 @@
 
   <!-- Subtle neutral v1.0 hairline border (no colored rim) -->
   <rect x="1.5" y="6.5" width="265" height="371" rx="21.5" stroke="#0F172A" stroke-opacity="0.11" stroke-width="1" />
+
+  <!-- FRONT FROST LAYER: Frozen corner rim glow, tiny icicle crystals & ice glints -->
+  <g>
+    <g filter="url(#card-01-frost-glow)" fill="none" stroke-linecap="round" opacity="0.42">
+      <path d="M 1.5 98 L 1.5 28 A 21.5 21.5 0 0 1 23 6.5 L 114 6.5" stroke="url(#card-01-frost-rim-tl)" stroke-width="5" />
+      <path d="M 266.5 284 L 266.5 356 A 21.5 21.5 0 0 1 245 377.5 L 154 377.5" stroke="url(#card-01-frost-rim-br)" stroke-width="5" />
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 1.5 94 L 1.5 28 A 21.5 21.5 0 0 1 23 6.5 L 110 6.5" stroke="url(#card-01-frost-rim-tl)" stroke-width="1.8" />
+      <path d="M 266.5 288 L 266.5 356 A 21.5 21.5 0 0 1 245 377.5 L 158 377.5" stroke="url(#card-01-frost-rim-br)" stroke-width="1.8" />
+    </g>
+    <g fill="#FFFFFF" fill-opacity="0.74" stroke="#0EA5E9" stroke-opacity="0.48" stroke-width="0.6">
+      <polygon points="24,6 32,6 28,17" />
+      <polygon points="42,6 53,6 47.5,21" />
+      <polygon points="64,6 73,6 68.5,16" />
+      <polygon points="1,32 1,41 11,36.5" />
+      <polygon points="1,52 1,61 9,56.5" />
+      <polygon points="196,378 205,378 200.5,367" />
+      <polygon points="216,378 227,378 221.5,362" />
+      <polygon points="238,378 246,378 242,367" />
+      <polygon points="267,322 267,331 257,326.5" />
+      <polygon points="267,342 267,351 259,346.5" />
+    </g>
+    <g fill="#FFFFFF" stroke="#0EA5E9" stroke-opacity="0.38" stroke-width="0.4">
+      <path class="frost-glint-1" d="M 15 16 L 16.2 19.8 L 20 21 L 16.2 22.2 L 15 26 L 13.8 22.2 L 10 21 L 13.8 19.8 Z" />
+      <path class="frost-glint-2" d="M 58 10 L 59 13 L 62 14 L 59 15 L 58 18 L 57 15 L 54 14 L 57 13 Z" />
+      <path class="frost-glint-3" d="M 9 50 L 10 53 L 13 54 L 10 55 L 9 58 L 8 55 L 5 54 L 8 53 Z" />
+      <path class="frost-glint-2" d="M 252 358 L 253.2 361.8 L 257 363 L 253.2 364.2 L 252 368 L 250.8 364.2 L 247 363 L 250.8 361.8 Z" />
+      <path class="frost-glint-1" d="M 210 366 L 211 369 L 214 370 L 211 371 L 210 374 L 209 371 L 206 370 L 209 369 Z" />
+      <path class="frost-glint-3" d="M 259 326 L 260 329 L 263 330 L 260 331 L 259 334 L 258 331 L 255 330 L 258 329 Z" />
+    </g>
+  </g>
 </svg>

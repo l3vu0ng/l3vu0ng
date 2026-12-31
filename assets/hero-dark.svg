@@ -16,14 +16,11 @@
       <rect x="0" y="0" width="1" height="1" fill="#FFFFFF" fill-opacity="0.035" />
       <rect x="2" y="2" width="1" height="1" fill="#FFFFFF" fill-opacity="0.028" />
     </pattern>
-    <filter id="aurora-mist" filterUnits="userSpaceOnUse" x="-60" y="-60" width="972" height="372">
-      <feGaussianBlur stdDeviation="20" />
+    <filter id="frost-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="852" height="252">
+      <feGaussianBlur stdDeviation="10" />
     </filter>
-    <filter id="aurora-glow" filterUnits="userSpaceOnUse" x="-50" y="-50" width="952" height="352">
-      <feGaussianBlur stdDeviation="12" />
-    </filter>
-    <filter id="wave-soft" filterUnits="userSpaceOnUse" x="-40" y="-40" width="932" height="332">
-      <feGaussianBlur stdDeviation="2.4" />
+    <filter id="frost-soft" filterUnits="userSpaceOnUse" x="0" y="0" width="852" height="252">
+      <feGaussianBlur stdDeviation="3" />
     </filter>
     <filter id="vinyl-shadow" filterUnits="userSpaceOnUse" x="620" y="52" width="210" height="160">
       <feDropShadow dx="4" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.45" />
@@ -31,19 +28,37 @@
     <filter id="sleeve-shadow" filterUnits="userSpaceOnUse" x="614" y="50" width="170" height="164">
       <feDropShadow dx="6" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.50" />
     </filter>
-    <linearGradient id="wave-aurora-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" />
-      <stop offset="28%" stop-color="#06B6D4" />
-      <stop offset="56%" stop-color="#38BDF8" />
-      <stop offset="80%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#34D399" />
+    <radialGradient id="frost-tl-mist" cx="16" cy="24" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.42" />
+      <stop offset="32%" stop-color="#7DD3FC" stop-opacity="0.22" />
+      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="frost-br-mist" cx="836" cy="228" r="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.42" />
+      <stop offset="34%" stop-color="#7DD3FC" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ice-facet-tl" x1="16" y1="24" x2="180" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.40" />
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="wave-fil-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" />
-      <stop offset="30%" stop-color="#06B6D4" />
-      <stop offset="58%" stop-color="#3B82F6" />
-      <stop offset="82%" stop-color="#8B5CF6" />
-      <stop offset="100%" stop-color="#10B981" />
+    <linearGradient id="ice-facet-br" x1="836" y1="228" x2="670" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.40" />
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="frost-rim-tl" x1="16" y1="24" x2="210" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="frost-rim-br" x1="836" y1="228" x2="640" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="vinyl-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
@@ -58,20 +73,20 @@
       <stop offset="100%" stop-color="#0A0C12" stop-opacity="0.58" />
     </linearGradient>
     <style>
-      .wave-breathe {
-        animation: w-breath 6s ease-in-out infinite alternate;
+      .frost-glint-1 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 4.2s ease-in-out infinite;
       }
-      .wave-pulse-1 {
-        stroke-dasharray: 220 980;
-        animation: w-flow-1 5.5s linear infinite;
+      .frost-glint-2 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 5.4s ease-in-out -1.8s infinite;
       }
-      .wave-pulse-2 {
-        stroke-dasharray: 160 1040;
-        animation: w-flow-2 7.2s linear infinite;
-      }
-      .wave-pulse-3 {
-        stroke-dasharray: 110 1090;
-        animation: w-flow-1 4.4s linear -1.8s infinite;
+      .frost-glint-3 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 4.8s ease-in-out -3.1s infinite;
       }
       .vinyl {
         transform-box: fill-box;
@@ -83,17 +98,9 @@
         transform-origin: center;
         animation: pulse-ring 2.4s ease-in-out infinite;
       }
-      @keyframes w-breath {
-        0%   { opacity: 0.45; }
-        100% { opacity: 0.72; }
-      }
-      @keyframes w-flow-1 {
-        from { stroke-dashoffset: 1200; }
-        to   { stroke-dashoffset: 0; }
-      }
-      @keyframes w-flow-2 {
-        from { stroke-dashoffset: 0; }
-        to   { stroke-dashoffset: -1200; }
+      @keyframes f-twinkle {
+        0%, 100% { opacity: 0.28; transform: scale(0.85); }
+        50%      { opacity: 0.95; transform: scale(1.15); }
       }
       @keyframes spin {
         from { transform: rotate(0deg); }
@@ -104,41 +111,12 @@
         50%      { opacity: 0.7; transform: scale(1.18); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .wave-breathe, .wave-pulse-1, .wave-pulse-2, .wave-pulse-3, .vinyl, .status-ring {
+        .frost-glint-1, .frost-glint-2, .frost-glint-3, .vinyl, .status-ring {
           animation: none;
         }
       }
     </style>
   </defs>
-
-  <!-- BACK LAYER: Aurora soundwave wrapping BEHIND top-left, bottom-left, top-right, bottom-right -->
-  <g>
-    <!-- Ultra-soft ethereal mist veil -->
-    <g class="wave-breathe" filter="url(#aurora-mist)" opacity="0.62">
-      <path d="M 190 22 C 125 6, 48 4, 22 36 C -2 66, 2 132, 34 190 C 56 228, 92 238, 140 236"
-            stroke="url(#wave-aurora-grad)" stroke-width="26" stroke-linecap="round" fill="none" />
-      <path d="M 555 28 C 635 8, 728 4, 792 22 C 844 38, 848 118, 834 182 C 822 228, 766 244, 672 234"
-            stroke="url(#wave-aurora-grad)" stroke-width="26" stroke-linecap="round" fill="none" />
-    </g>
-    <!-- Soft outer glow behind left edge, top-left arc, top-right arc & right vinyl loop -->
-    <g class="wave-breathe" filter="url(#aurora-glow)">
-      <path d="M 190 22 C 125 6, 48 4, 22 36 C -2 66, 2 132, 34 190 C 56 228, 92 238, 140 236"
-            stroke="url(#wave-aurora-grad)" stroke-width="15" stroke-linecap="round" fill="none" />
-      <path d="M 555 28 C 635 8, 728 4, 792 22 C 844 38, 848 118, 834 182 C 822 228, 766 244, 672 234"
-            stroke="url(#wave-aurora-grad)" stroke-width="15" stroke-linecap="round" fill="none" />
-    </g>
-    <!-- Softly diffused soundwave lines on the BACK outer arcs -->
-    <g filter="url(#wave-soft)">
-      <path d="M 196 22 C 128 6, 48 6, 22 36 C 0 62, 4 128, 34 188 C 56 226, 94 238, 148 236"
-            stroke="url(#wave-fil-grad)" stroke-width="2.2" stroke-opacity="0.62" stroke-linecap="round" fill="none" />
-      <path class="wave-pulse-2" d="M 196 22 C 128 6, 48 6, 22 36 C 0 62, 4 128, 34 188 C 56 226, 94 238, 148 236"
-            stroke="url(#wave-fil-grad)" stroke-width="3.2" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
-      <path d="M 550 30 C 632 8, 728 6, 792 22 C 842 36, 846 118, 832 182 C 820 226, 764 242, 668 234"
-            stroke="url(#wave-fil-grad)" stroke-width="2.2" stroke-opacity="0.62" stroke-linecap="round" fill="none" />
-      <path class="wave-pulse-1" d="M 550 30 C 632 8, 728 6, 792 22 C 842 36, 846 118, 832 182 C 820 226, 764 242, 668 234"
-            stroke="url(#wave-fil-grad)" stroke-width="3.2" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
-    </g>
-  </g>
 
   <!-- PURE FROST BLUE HEROCARD (x=16, y=24, w=820, h=204) -->
   <g>
@@ -146,6 +124,51 @@
     <rect x="16" y="24" width="820" height="204" rx="26" fill="url(#hero-frost-grain)" />
     <!-- Subtle neutral v1.0 hairline border (no colored rim) -->
     <rect x="16.5" y="24.5" width="819" height="203" rx="25.5" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
+  </g>
+
+  <!-- FREEZING / FROST EFFECT: Top-left & bottom-right corners (clipped inside card) -->
+  <g clip-path="url(#hero-clip)">
+    <!-- Soft inner frost mist -->
+    <circle cx="16" cy="24" r="220" fill="url(#frost-tl-mist)" />
+    <circle cx="836" cy="228" r="225" fill="url(#frost-br-mist)" />
+
+    <!-- Top-left crystalline ice shards & frozen edge -->
+    <g>
+      <polygon points="16,24 198,24 146,42 98,38 68,66 44,96 28,136 16,162" fill="url(#ice-facet-tl)" />
+      <polygon points="16,24 134,24 94,48 58,44 38,82 16,118" fill="#E0F2FE" fill-opacity="0.14" stroke="#E0F2FE" stroke-opacity="0.34" stroke-width="0.7" />
+      <polygon points="16,24 88,24 62,56 32,76 16,86" fill="#F0F9FF" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="0.75" />
+      <polygon points="62,24 148,24 114,42 82,36" fill="#BAE6FD" fill-opacity="0.16" stroke="#E0F2FE" stroke-opacity="0.26" stroke-width="0.6" />
+      <polygon points="16,66 46,56 36,98 16,124" fill="#BAE6FD" fill-opacity="0.15" stroke="#E0F2FE" stroke-opacity="0.26" stroke-width="0.6" />
+      <polygon points="94,24 182,24 142,35 112,33" fill="#E0F2FE" fill-opacity="0.11" />
+      <!-- Delicate frost fern / ice veins radiating inward from top-left -->
+      <g fill="none" stroke="#E0F2FE" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 20 28 L 78 62 M 40 39 L 44 29 M 54 48 L 62 39 M 62 53 L 52 57" stroke-width="0.95" stroke-opacity="0.52" />
+        <path d="M 32 25 L 122 39 M 64 30 L 72 24 M 84 33 L 92 26 M 98 35 L 86 43 M 56 29 L 48 36" stroke-width="0.8" stroke-opacity="0.44" />
+        <path d="M 18 46 L 44 102 M 26 64 L 18 70 M 33 78 L 44 74 M 37 88 L 28 96 M 24 58 L 36 52" stroke-width="0.8" stroke-opacity="0.44" />
+        <path d="M 24 32 L 58 84 M 38 54 L 49 52 M 48 69 L 39 74 M 32 45 L 25 53" stroke-width="0.7" stroke-opacity="0.38" />
+        <path d="M 118 25 L 168 33 M 138 28 L 148 24 M 150 30 L 142 36" stroke-width="0.65" stroke-opacity="0.32" />
+        <path d="M 17 104 L 30 144 M 22 118 L 29 115 M 25 128 L 18 133" stroke-width="0.65" stroke-opacity="0.30" />
+      </g>
+    </g>
+
+    <!-- Bottom-right crystalline ice shards & frozen edge -->
+    <g>
+      <polygon points="836,228 650,228 704,210 752,214 784,186 808,156 824,116 836,92" fill="url(#ice-facet-br)" />
+      <polygon points="836,228 716,228 756,204 794,208 814,170 836,134" fill="#E0F2FE" fill-opacity="0.14" stroke="#E0F2FE" stroke-opacity="0.34" stroke-width="0.7" />
+      <polygon points="836,228 764,228 790,196 820,176 836,166" fill="#F0F9FF" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="0.75" />
+      <polygon points="790,228 702,228 738,210 770,216" fill="#BAE6FD" fill-opacity="0.16" stroke="#E0F2FE" stroke-opacity="0.26" stroke-width="0.6" />
+      <polygon points="836,186 806,196 816,154 836,128" fill="#BAE6FD" fill-opacity="0.15" stroke="#E0F2FE" stroke-opacity="0.26" stroke-width="0.6" />
+      <polygon points="758,228 668,228 708,217 738,219" fill="#E0F2FE" fill-opacity="0.11" />
+      <!-- Delicate frost fern / ice veins radiating inward from bottom-right -->
+      <g fill="none" stroke="#E0F2FE" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 832 224 L 774 190 M 812 213 L 808 223 M 798 204 L 790 213 M 790 199 L 800 195" stroke-width="0.95" stroke-opacity="0.52" />
+        <path d="M 820 227 L 730 213 M 788 222 L 780 228 M 768 219 L 760 226 M 754 217 L 766 209 M 796 223 L 804 216" stroke-width="0.8" stroke-opacity="0.44" />
+        <path d="M 834 206 L 808 150 M 826 188 L 834 182 M 819 174 L 808 178 M 815 164 L 824 156 M 828 194 L 816 200" stroke-width="0.8" stroke-opacity="0.44" />
+        <path d="M 828 220 L 794 168 M 814 198 L 803 200 M 804 183 L 813 178 M 820 207 L 827 199" stroke-width="0.7" stroke-opacity="0.38" />
+        <path d="M 734 227 L 682 219 M 714 224 L 704 228 M 702 222 L 710 216" stroke-width="0.65" stroke-opacity="0.32" />
+        <path d="M 835 148 L 822 108 M 830 134 L 823 137 M 827 124 L 834 119" stroke-width="0.65" stroke-opacity="0.30" />
+      </g>
+    </g>
   </g>
 
   <!-- Hero Typography (@2x Google Fonts) -->
@@ -182,30 +205,40 @@
     <rect x="634.5" y="64.5" width="123" height="123" rx="13.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
   </g>
 
-  <!-- FRONT LAYER: Dreamy ethereal Musical Soundwave Aurora rising diagonally across the open gap -->
+  <!-- FRONT FROST LAYER: Frozen corner rim glow, tiny icicle crystals & ice glints -->
   <g>
-    <!-- Ultra-soft wide mist veil -->
-    <path class="wave-breathe" filter="url(#aurora-mist)" opacity="0.68"
-          d="M 140 236 C 235 244, 345 244, 396 202 C 446 160, 472 62, 558 28"
-          stroke="url(#wave-aurora-grad)" stroke-width="28" stroke-linecap="round" fill="none" />
-    <!-- Soft aurora ribbon glow underneath the diffused soundwave strands -->
-    <path class="wave-breathe" filter="url(#aurora-glow)"
-          d="M 140 236 C 235 244, 345 244, 396 202 C 446 160, 472 62, 558 28"
-          stroke="url(#wave-aurora-grad)" stroke-width="17" stroke-linecap="round" fill="none" />
-    <!-- Softly diffused 3-strand stereo soundwave -->
-    <g filter="url(#wave-soft)">
-      <path d="M 140 236 C 185 224, 215 248, 260 236 C 305 224, 340 242, 378 216 C 414 190, 434 150, 456 122 C 478 94, 514 42, 558 28"
-            stroke="url(#wave-fil-grad)" stroke-width="2.6" stroke-opacity="0.78" stroke-linecap="round" fill="none" />
-      <path d="M 144 238 C 190 250, 222 222, 266 238 C 310 252, 348 222, 384 206 C 420 190, 438 134, 462 114 C 486 94, 518 52, 558 32"
-            stroke="url(#wave-fil-grad)" stroke-width="1.8" stroke-opacity="0.56" stroke-linecap="round" fill="none" />
-      <path d="M 150 234 C 196 232, 228 242, 272 230 C 316 218, 352 234, 390 212 C 424 192, 444 162, 466 130 C 488 98, 520 34, 556 26"
-            stroke="url(#wave-fil-grad)" stroke-width="1.3" stroke-opacity="0.38" stroke-linecap="round" fill="none" />
-      <path class="wave-pulse-1"
-            d="M 140 236 C 185 224, 215 248, 260 236 C 305 224, 340 242, 378 216 C 414 190, 434 150, 456 122 C 478 94, 514 42, 558 28"
-            stroke="#FFFFFF" stroke-width="3.2" stroke-opacity="0.72" stroke-linecap="round" fill="none" />
-      <path class="wave-pulse-3"
-            d="M 144 238 C 190 250, 222 222, 266 238 C 310 252, 348 222, 384 206 C 420 190, 438 134, 462 114 C 486 94, 518 52, 558 32"
-            stroke="url(#wave-fil-grad)" stroke-width="2.6" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
+    <!-- Glowing icy corner rims -->
+    <g filter="url(#frost-glow)" fill="none" stroke-linecap="round" opacity="0.55">
+      <path d="M 16.5 148 L 16.5 50 A 25.5 25.5 0 0 1 42 24.5 L 196 24.5" stroke="url(#frost-rim-tl)" stroke-width="6" />
+      <path d="M 835.5 106 L 835.5 202 A 25.5 25.5 0 0 1 810 227.5 L 652 227.5" stroke="url(#frost-rim-br)" stroke-width="6" />
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 16.5 142 L 16.5 50 A 25.5 25.5 0 0 1 42 24.5 L 192 24.5" stroke="url(#frost-rim-tl)" stroke-width="2.2" />
+      <path d="M 835.5 110 L 835.5 202 A 25.5 25.5 0 0 1 810 227.5 L 656 227.5" stroke="url(#frost-rim-br)" stroke-width="2.2" />
+    </g>
+
+    <!-- Subtle frosted ice teeth / crystal tips hugging outer top-left & bottom-right rims -->
+    <g fill="#E0F2FE" fill-opacity="0.46" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="0.6">
+      <polygon points="52,24 62,24 57,38" />
+      <polygon points="74,24 89,24 81,46" />
+      <polygon points="108,24 120,24 114,39" />
+      <polygon points="16,64 16,76 28,70" />
+      <polygon points="16,92 16,104 25,98" />
+      <polygon points="728,228 740,228 734,214" />
+      <polygon points="762,228 776,228 769,206" />
+      <polygon points="794,228 804,228 799,213" />
+      <polygon points="836,158 836,170 824,164" />
+      <polygon points="836,184 836,196 827,190" />
+    </g>
+
+    <!-- Tiny crystalline sparkles on the two frozen corners -->
+    <g fill="#FFFFFF">
+      <path class="frost-glint-1" d="M 42 36 L 43.4 40.6 L 48 42 L 43.4 43.4 L 42 48 L 40.6 43.4 L 36 42 L 40.6 40.6 Z" />
+      <path class="frost-glint-2" d="M 96 30 L 97 33 L 100 34 L 97 35 L 96 38 L 95 35 L 92 34 L 95 33 Z" />
+      <path class="frost-glint-3" d="M 27 84 L 28.2 87.8 L 32 89 L 28.2 90.2 L 27 94 L 25.8 90.2 L 22 89 L 25.8 87.8 Z" />
+      <path class="frost-glint-2" d="M 812 204 L 813.4 208.6 L 818 210 L 813.4 211.4 L 812 216 L 810.6 211.4 L 806 210 L 810.6 208.6 Z" />
+      <path class="frost-glint-1" d="M 756 214 L 757 217 L 760 218 L 757 219 L 756 222 L 755 219 L 752 218 L 755 217 Z" />
+      <path class="frost-glint-3" d="M 824 162 L 825.2 165.8 L 829 167 L 825.2 168.2 L 824 172 L 822.8 168.2 L 819 167 L 822.8 165.8 Z" />
     </g>
   </g>
 </svg>

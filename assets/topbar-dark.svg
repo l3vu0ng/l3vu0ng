@@ -50,6 +50,41 @@
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
+    <filter id="tb-frost-glow" filterUnits="userSpaceOnUse" x="0" y="-12" width="852" height="80">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <radialGradient id="tb-frost-tl-mist" cx="16" cy="1" r="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.42" />
+      <stop offset="38%" stop-color="#7DD3FC" stop-opacity="0.20" />
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="tb-frost-br-mist" cx="836" cy="55" r="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.42" />
+      <stop offset="38%" stop-color="#7DD3FC" stop-opacity="0.20" />
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="tb-ice-facet-tl" x1="16" y1="1" x2="108" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.36" />
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="tb-ice-facet-br" x1="836" y1="55" x2="744" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.36" />
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="tb-frost-rim-tl" x1="16" y1="1" x2="122" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.92" />
+      <stop offset="48%" stop-color="#7DD3FC" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="tb-frost-rim-br" x1="836" y1="55" x2="730" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.92" />
+      <stop offset="48%" stop-color="#7DD3FC" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
     <style>
       .eq-b {
         transform-box: fill-box;
@@ -79,8 +114,22 @@
         94%     { transform: translateX(460px); opacity: 0.9; }
         100%    { transform: translateX(460px); opacity: 0; }
       }
+      .frost-glint-1 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 4.4s ease-in-out -0.5s infinite;
+      }
+      .frost-glint-2 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: f-twinkle 5.2s ease-in-out -2.1s infinite;
+      }
+      @keyframes f-twinkle {
+        0%, 100% { opacity: 0.28; transform: scale(0.85); }
+        50%      { opacity: 0.95; transform: scale(1.15); }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .eq-b, .scrub-fill, .lcd-glint { animation: none; }
+        .eq-b, .scrub-fill, .lcd-glint, .frost-glint-1, .frost-glint-2 { animation: none; }
       }
     </style>
   </defs>
@@ -90,6 +139,29 @@
   <g clip-path="url(#tb-clip)">
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-bg)" fill-opacity="0.94" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-grain)" />
+    <!-- FREEZING / FROST EFFECT: Top-left & bottom-right corners -->
+    <circle cx="16" cy="1" r="115" fill="url(#tb-frost-tl-mist)" />
+    <circle cx="836" cy="55" r="115" fill="url(#tb-frost-br-mist)" />
+    <g>
+      <polygon points="16,1 106,1 74,14 48,11 32,26 16,44" fill="url(#tb-ice-facet-tl)" />
+      <polygon points="16,1 68,1 46,16 26,28 16,34" fill="#E0F2FE" fill-opacity="0.14" stroke="#E0F2FE" stroke-opacity="0.32" stroke-width="0.6" />
+      <polygon points="16,1 44,1 32,16 16,24" fill="#F0F9FF" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="0.65" />
+      <polygon points="48,1 96,1 74,10 56,8" fill="#BAE6FD" fill-opacity="0.15" stroke="#E0F2FE" stroke-opacity="0.26" stroke-width="0.5" />
+      <g fill="none" stroke="#E0F2FE" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 19 4 L 46 21 M 30 11 L 34 3 M 39 16 L 44 10" stroke-width="0.75" stroke-opacity="0.50" />
+        <path d="M 32 2 L 78 10 M 52 5 L 58 1 M 64 7 L 58 12" stroke-width="0.65" stroke-opacity="0.40" />
+      </g>
+    </g>
+    <g>
+      <polygon points="836,55 746,55 778,42 804,45 820,30 836,12" fill="url(#tb-ice-facet-br)" />
+      <polygon points="836,55 784,55 806,40 826,28 836,22" fill="#E0F2FE" fill-opacity="0.14" stroke="#E0F2FE" stroke-opacity="0.32" stroke-width="0.6" />
+      <polygon points="836,55 808,55 820,40 836,32" fill="#F0F9FF" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="0.65" />
+      <polygon points="804,55 756,55 778,46 796,48" fill="#BAE6FD" fill-opacity="0.15" stroke="#E0F2FE" stroke-opacity="0.26" stroke-width="0.5" />
+      <g fill="none" stroke="#E0F2FE" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 833 52 L 806 35 M 822 45 L 818 53 M 813 40 L 808 46" stroke-width="0.75" stroke-opacity="0.50" />
+        <path d="M 820 54 L 774 46 M 800 51 L 794 55 M 788 49 L 794 44" stroke-width="0.65" stroke-opacity="0.40" />
+      </g>
+    </g>
   </g>
   <rect x="16.5" y="1.5" width="819" height="53" rx="16.5" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
 
@@ -138,6 +210,31 @@
     <line x1="788" y1="23" x2="804" y2="23" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="28" x2="804" y2="28" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="33" x2="799" y2="33" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <!-- FRONT FROST LAYER: Frozen corner rim glow, tiny icicle crystals & ice glints -->
+  <g>
+    <g filter="url(#tb-frost-glow)" fill="none" stroke-linecap="round" opacity="0.50">
+      <path d="M 16.5 40 L 16.5 18 A 16.5 16.5 0 0 1 33 1.5 L 112 1.5" stroke="url(#tb-frost-rim-tl)" stroke-width="4.5" />
+      <path d="M 835.5 16 L 835.5 38 A 16.5 16.5 0 0 1 819 54.5 L 740 54.5" stroke="url(#tb-frost-rim-br)" stroke-width="4.5" />
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 16.5 38 L 16.5 18 A 16.5 16.5 0 0 1 33 1.5 L 108 1.5" stroke="url(#tb-frost-rim-tl)" stroke-width="1.8" />
+      <path d="M 835.5 18 L 835.5 38 A 16.5 16.5 0 0 1 819 54.5 L 744 54.5" stroke="url(#tb-frost-rim-br)" stroke-width="1.8" />
+    </g>
+    <g fill="#E0F2FE" fill-opacity="0.46" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="0.5">
+      <polygon points="34,1 41,1 37.5,11" />
+      <polygon points="52,1 62,1 57,14" />
+      <polygon points="74,1 81,1 77.5,9" />
+      <polygon points="772,55 779,55 775.5,47" />
+      <polygon points="790,55 800,55 795,42" />
+      <polygon points="811,55 818,55 814.5,45" />
+    </g>
+    <g fill="#FFFFFF">
+      <path class="frost-glint-1" d="M 28 8 L 29 11 L 32 12 L 29 13 L 28 16 L 27 13 L 24 12 L 27 11 Z" />
+      <path class="frost-glint-2" d="M 66 5 L 66.9 7.6 L 69.5 8.5 L 66.9 9.4 L 66 12 L 65.1 9.4 L 62.5 8.5 L 65.1 7.6 Z" />
+      <path class="frost-glint-2" d="M 824 40 L 825 43 L 828 44 L 825 45 L 824 48 L 823 45 L 820 44 L 823 43 Z" />
+      <path class="frost-glint-1" d="M 786 44 L 786.9 46.6 L 789.5 47.5 L 786.9 48.4 L 786 51 L 785.1 48.4 L 782.5 47.5 L 785.1 46.6 Z" />
+    </g>
   </g>
   </g>
 </svg>
