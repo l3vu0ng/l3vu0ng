@@ -56,9 +56,9 @@
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.0" />
     </linearGradient>
     <linearGradient id="glass-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52" />
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.22" />
     </linearGradient>
     <linearGradient id="glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
@@ -163,15 +163,9 @@
 
   <!-- LAYER 2: ULTRA-TRANSLUCENT APPLE LIQUID GLASS HEROCARD -->
   <g>
-    <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-bg)" fill-opacity="0.92" />
+    <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-bg)" fill-opacity="0.96" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#glass-sheen)" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-grain)" />
-    <!-- Subtle inner aurora refraction leaking through the frosted glass -->
-    <g clip-path="url(#hero-clip)" opacity="0.28">
-      <ellipse cx="180" cy="40" rx="210" ry="90" fill="#10B981" filter="url(#aurora-blur-back)" />
-      <ellipse cx="520" cy="210" rx="220" ry="85" fill="#3B82F6" filter="url(#aurora-blur-back)" />
-      <ellipse cx="780" cy="44" rx="140" ry="80" fill="#F59E0B" filter="url(#aurora-blur-back)" />
-    </g>
     <!-- Subtle neutral v1.0 hairline border (no colored rim) -->
     <rect x="16.5" y="18.5" width="819" height="203" rx="25.5" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1" />
   </g>
