@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="112" viewBox="0 0 760 112" fill="none" role="img" aria-label="Track 03: HousePricePrediction — AWS ML, 66% RMSE reduction. SageMaker XGBoost ($87.3k to $29.9k RMSE), 26 unit tests. Stack: Python, SageMaker, Lambda, CloudFormation.">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="758" height="110" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1" />
+
+  <!-- Track Number -->
+  <text x="26" y="60" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#8B949E">03</text>
+
+  <!-- Album Cover: Regression Contours -->
+  <g>
+    <rect x="48" y="22" width="68" height="68" rx="10" fill="#19150E" stroke="#9E6A03" stroke-opacity="0.5" stroke-width="1" />
+    <rect x="61" y="64" width="5.5" height="12" rx="1.5" fill="#E3B341" fill-opacity="0.32" />
+    <rect x="70" y="57" width="5.5" height="19" rx="1.5" fill="#E3B341" fill-opacity="0.46" />
+    <rect x="79" y="51" width="5.5" height="25" rx="1.5" fill="#E3B341" fill-opacity="0.62" />
+    <rect x="88" y="43" width="5.5" height="33" rx="1.5" fill="#E3B341" fill-opacity="0.78" />
+    <rect x="97" y="36" width="5.5" height="40" rx="1.5" fill="#E3B341" fill-opacity="0.92" />
+    <path d="M 61 61 Q 80 50 102 34" stroke="#F2CC60" stroke-width="1.6" stroke-linecap="round" />
+    <circle cx="102" cy="34" r="2.8" fill="#F2CC60" />
+  </g>
+
+  <!-- Track Text -->
+  <text x="134" y="42" class="sans" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#F0F6FC">HousePricePrediction</text>
+  <rect x="332" y="26" width="66" height="21" rx="10.5" fill="#E3B341" fill-opacity="0.12" stroke="#E3B341" stroke-opacity="0.42" stroke-width="1" />
+  <text x="365" y="40" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="0.4" fill="#E3B341">AWS ML</text>
+  <text x="134" y="64" class="sans" font-size="13.5" fill="#9BA3AE">SageMaker XGBoost ($87.3k → $29.9k) · 26 tests</text>
+  <text x="134" y="88" class="mono" font-size="12" fill="#8B949E">Python · SageMaker · Lambda · CloudFormation</text>
+
+  <!-- 9-Bar Acoustic Waveform -->
+  <g fill="#E3B341">
+    <rect x="564" y="51" width="3" height="10" rx="1.5" fill-opacity="0.4" />
+    <rect x="571" y="49" width="3" height="14" rx="1.5" fill-opacity="0.52" />
+    <rect x="578" y="47" width="3" height="18" rx="1.5" fill-opacity="0.62" />
+    <rect x="585" y="48" width="3" height="16" rx="1.5" fill-opacity="0.58" />
+    <rect x="592" y="44" width="3" height="24" rx="1.5" fill-opacity="0.74" />
+    <rect x="599" y="42" width="3" height="28" rx="1.5" fill-opacity="0.82" />
+    <rect x="606" y="38" width="3" height="36" rx="1.5" fill-opacity="0.95" />
+    <rect x="613" y="41" width="3" height="30" rx="1.5" fill-opacity="0.86" />
+    <rect x="620" y="46" width="3" height="20" rx="1.5" fill-opacity="0.65" />
+  </g>
+
+  <!-- Right Outcome Tag & Vector Play Button -->
+  <text x="682" y="60" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.4" fill="#8B949E">-66%</text>
+  <circle cx="714" cy="56" r="18" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <polygon points="710,49 710,63 721,56" fill="#F0F6FC" />
+</svg>

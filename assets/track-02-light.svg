@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="112" viewBox="0 0 760 112" fill="none" role="img" aria-label="Track 02: PhongVu AI Sales Agent — GenAI, 6 tool types. RAG discovery, image search, and guided checkout. Stack: Next.js, TypeScript, LangGraph, Supabase.">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="758" height="110" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+
+  <!-- Track Number -->
+  <text x="26" y="60" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#59636E">02</text>
+
+  <!-- Album Cover: Neural Synth Rings -->
+  <g>
+    <rect x="48" y="22" width="68" height="68" rx="10" fill="#0E1420" />
+    <ellipse cx="82" cy="56" rx="20" ry="10" transform="rotate(-35 82 56)" stroke="#58A6FF" stroke-opacity="0.7" stroke-width="1.3" />
+    <ellipse cx="82" cy="56" rx="20" ry="10" transform="rotate(35 82 56)" stroke="#58A6FF" stroke-opacity="0.7" stroke-width="1.3" />
+    <circle cx="82" cy="56" r="19" stroke="#58A6FF" stroke-opacity="0.32" stroke-width="1.1" />
+    <polygon points="82,49 89,56 82,63 75,56" fill="#79C0FF" />
+    <circle cx="67" cy="45" r="2.2" fill="#58A6FF" />
+    <circle cx="97" cy="45" r="2.2" fill="#79C0FF" />
+    <circle cx="82" cy="75" r="2.2" fill="#58A6FF" />
+  </g>
+
+  <!-- Track Text -->
+  <text x="134" y="42" class="sans" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#1F2328">PhongVu AI Sales Agent</text>
+  <rect x="352" y="26" width="58" height="21" rx="10.5" fill="#0969DA" fill-opacity="0.1" stroke="#0969DA" stroke-opacity="0.36" stroke-width="1" />
+  <text x="381" y="40" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="0.4" fill="#0550AE">GENAI</text>
+  <text x="134" y="64" class="sans" font-size="13.5" fill="#57606A">RAG discovery, image search, guided checkout</text>
+  <text x="134" y="88" class="mono" font-size="12" fill="#59636E">Next.js · TypeScript · LangGraph · Supabase</text>
+
+  <!-- 9-Bar Acoustic Waveform -->
+  <g fill="#0969DA">
+    <rect x="564" y="47" width="3" height="18" rx="1.5" fill-opacity="0.52" />
+    <rect x="571" y="39" width="3" height="34" rx="1.5" fill-opacity="0.9" />
+    <rect x="578" y="46" width="3" height="20" rx="1.5" fill-opacity="0.68" />
+    <rect x="585" y="37" width="3" height="38" rx="1.5" />
+    <rect x="592" y="49" width="3" height="14" rx="1.5" fill-opacity="0.55" />
+    <rect x="599" y="41" width="3" height="30" rx="1.5" fill-opacity="0.85" />
+    <rect x="606" y="45" width="3" height="22" rx="1.5" fill-opacity="0.72" />
+    <rect x="613" y="40" width="3" height="32" rx="1.5" fill-opacity="0.88" />
+    <rect x="620" y="49" width="3" height="14" rx="1.5" fill-opacity="0.45" />
+  </g>
+
+  <!-- Right Scale Tag & Vector Play Button -->
+  <text x="682" y="60" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.4" fill="#59636E">6 TOOLS</text>
+  <circle cx="714" cy="56" r="18" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <polygon points="710,49 710,63 721,56" fill="#1F2328" />
+</svg>
