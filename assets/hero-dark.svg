@@ -16,8 +16,14 @@
       <rect x="0" y="0" width="1" height="1" fill="#FFFFFF" fill-opacity="0.035" />
       <rect x="2" y="2" width="1" height="1" fill="#FFFFFF" fill-opacity="0.028" />
     </pattern>
-    <filter id="aurora-glow" filterUnits="userSpaceOnUse" x="-40" y="-40" width="932" height="332">
-      <feGaussianBlur stdDeviation="8" />
+    <filter id="aurora-mist" filterUnits="userSpaceOnUse" x="-60" y="-60" width="972" height="372">
+      <feGaussianBlur stdDeviation="20" />
+    </filter>
+    <filter id="aurora-glow" filterUnits="userSpaceOnUse" x="-50" y="-50" width="952" height="352">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="wave-soft" filterUnits="userSpaceOnUse" x="-40" y="-40" width="932" height="332">
+      <feGaussianBlur stdDeviation="2.4" />
     </filter>
     <filter id="vinyl-shadow" filterUnits="userSpaceOnUse" x="620" y="52" width="210" height="160">
       <feDropShadow dx="4" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.45" />
@@ -107,24 +113,31 @@
 
   <!-- BACK LAYER: Aurora soundwave wrapping BEHIND top-left, bottom-left, top-right, bottom-right -->
   <g>
+    <!-- Ultra-soft ethereal mist veil -->
+    <g class="wave-breathe" filter="url(#aurora-mist)" opacity="0.62">
+      <path d="M 190 22 C 125 6, 48 4, 22 36 C -2 66, 2 132, 34 190 C 56 228, 92 238, 140 236"
+            stroke="url(#wave-aurora-grad)" stroke-width="26" stroke-linecap="round" fill="none" />
+      <path d="M 555 28 C 635 8, 728 4, 792 22 C 844 38, 848 118, 834 182 C 822 228, 766 244, 672 234"
+            stroke="url(#wave-aurora-grad)" stroke-width="26" stroke-linecap="round" fill="none" />
+    </g>
     <!-- Soft outer glow behind left edge, top-left arc, top-right arc & right vinyl loop -->
     <g class="wave-breathe" filter="url(#aurora-glow)">
-      <!-- Top-left wrap behind card -->
       <path d="M 190 22 C 125 6, 48 4, 22 36 C -2 66, 2 132, 34 190 C 56 228, 92 238, 140 236"
-            stroke="url(#wave-aurora-grad)" stroke-width="14" stroke-linecap="round" fill="none" />
-      <!-- Top-right & right wrap behind card/vinyl -->
+            stroke="url(#wave-aurora-grad)" stroke-width="15" stroke-linecap="round" fill="none" />
       <path d="M 555 28 C 635 8, 728 4, 792 22 C 844 38, 848 118, 834 182 C 822 228, 766 244, 672 234"
-            stroke="url(#wave-aurora-grad)" stroke-width="14" stroke-linecap="round" fill="none" />
+            stroke="url(#wave-aurora-grad)" stroke-width="15" stroke-linecap="round" fill="none" />
     </g>
-    <!-- Crisp soundwave lines on the BACK outer arcs (so they tuck smoothly behind the card edge!) -->
-    <path d="M 196 22 C 128 6, 48 6, 22 36 C 0 62, 4 128, 34 188 C 56 226, 94 238, 148 236"
-          stroke="url(#wave-fil-grad)" stroke-width="1.5" stroke-opacity="0.68" stroke-linecap="round" fill="none" />
-    <path class="wave-pulse-2" d="M 196 22 C 128 6, 48 6, 22 36 C 0 62, 4 128, 34 188 C 56 226, 94 238, 148 236"
-          stroke="url(#wave-fil-grad)" stroke-width="2.4" stroke-opacity="0.92" stroke-linecap="round" fill="none" />
-    <path d="M 550 30 C 632 8, 728 6, 792 22 C 842 36, 846 118, 832 182 C 820 226, 764 242, 668 234"
-          stroke="url(#wave-fil-grad)" stroke-width="1.5" stroke-opacity="0.68" stroke-linecap="round" fill="none" />
-    <path class="wave-pulse-1" d="M 550 30 C 632 8, 728 6, 792 22 C 842 36, 846 118, 832 182 C 820 226, 764 242, 668 234"
-          stroke="url(#wave-fil-grad)" stroke-width="2.4" stroke-opacity="0.92" stroke-linecap="round" fill="none" />
+    <!-- Softly diffused soundwave lines on the BACK outer arcs -->
+    <g filter="url(#wave-soft)">
+      <path d="M 196 22 C 128 6, 48 6, 22 36 C 0 62, 4 128, 34 188 C 56 226, 94 238, 148 236"
+            stroke="url(#wave-fil-grad)" stroke-width="2.2" stroke-opacity="0.62" stroke-linecap="round" fill="none" />
+      <path class="wave-pulse-2" d="M 196 22 C 128 6, 48 6, 22 36 C 0 62, 4 128, 34 188 C 56 226, 94 238, 148 236"
+            stroke="url(#wave-fil-grad)" stroke-width="3.2" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
+      <path d="M 550 30 C 632 8, 728 6, 792 22 C 842 36, 846 118, 832 182 C 820 226, 764 242, 668 234"
+            stroke="url(#wave-fil-grad)" stroke-width="2.2" stroke-opacity="0.62" stroke-linecap="round" fill="none" />
+      <path class="wave-pulse-1" d="M 550 30 C 632 8, 728 6, 792 22 C 842 36, 846 118, 832 182 C 820 226, 764 242, 668 234"
+            stroke="url(#wave-fil-grad)" stroke-width="3.2" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
+    </g>
   </g>
 
   <!-- PURE FROST BLUE HEROCARD (x=16, y=24, w=820, h=204) -->
@@ -169,27 +182,30 @@
     <rect x="634.5" y="64.5" width="123" height="123" rx="13.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
   </g>
 
-  <!-- FRONT LAYER: Musical Soundwave Aurora rising diagonally across the open gap between @l3vu0ng and the avatar sleeve! -->
+  <!-- FRONT LAYER: Dreamy ethereal Musical Soundwave Aurora rising diagonally across the open gap -->
   <g>
-    <!-- Soft aurora ribbon glow underneath the crisp soundwave strands -->
+    <!-- Ultra-soft wide mist veil -->
+    <path class="wave-breathe" filter="url(#aurora-mist)" opacity="0.68"
+          d="M 140 236 C 235 244, 345 244, 396 202 C 446 160, 472 62, 558 28"
+          stroke="url(#wave-aurora-grad)" stroke-width="28" stroke-linecap="round" fill="none" />
+    <!-- Soft aurora ribbon glow underneath the diffused soundwave strands -->
     <path class="wave-breathe" filter="url(#aurora-glow)"
           d="M 140 236 C 235 244, 345 244, 396 202 C 446 160, 472 62, 558 28"
-          stroke="url(#wave-aurora-grad)" stroke-width="16" stroke-linecap="round" fill="none" />
-    <!-- Strand 1: Primary musical soundwave curve (smooth oscillating harmonic crests) -->
-    <path d="M 140 236 C 185 224, 215 248, 260 236 C 305 224, 340 242, 378 216 C 414 190, 434 150, 456 122 C 478 94, 514 42, 558 28"
-          stroke="url(#wave-fil-grad)" stroke-width="2.1" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
-    <!-- Strand 2: Counter-harmonic soundwave (intertwines like a live stereo audio signal!) -->
-    <path d="M 144 238 C 190 250, 222 222, 266 238 C 310 252, 348 222, 384 206 C 420 190, 438 134, 462 114 C 486 94, 518 52, 558 32"
-          stroke="url(#wave-fil-grad)" stroke-width="1.35" stroke-opacity="0.64" stroke-linecap="round" fill="none" />
-    <!-- Strand 3: Fine whisper harmonic -->
-    <path d="M 150 234 C 196 232, 228 242, 272 230 C 316 218, 352 234, 390 212 C 424 192, 444 162, 466 130 C 488 98, 520 34, 556 26"
-          stroke="url(#wave-fil-grad)" stroke-width="0.95" stroke-opacity="0.42" stroke-linecap="round" fill="none" />
-    <!-- Animated gliding light pulses flowing along the soundwave! -->
-    <path class="wave-pulse-1"
-          d="M 140 236 C 185 224, 215 248, 260 236 C 305 224, 340 242, 378 216 C 414 190, 434 150, 456 122 C 478 94, 514 42, 558 28"
-          stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.78" stroke-linecap="round" fill="none" />
-    <path class="wave-pulse-3"
-          d="M 144 238 C 190 250, 222 222, 266 238 C 310 252, 348 222, 384 206 C 420 190, 438 134, 462 114 C 486 94, 518 52, 558 32"
-          stroke="url(#wave-fil-grad)" stroke-width="2.1" stroke-opacity="0.95" stroke-linecap="round" fill="none" />
+          stroke="url(#wave-aurora-grad)" stroke-width="17" stroke-linecap="round" fill="none" />
+    <!-- Softly diffused 3-strand stereo soundwave -->
+    <g filter="url(#wave-soft)">
+      <path d="M 140 236 C 185 224, 215 248, 260 236 C 305 224, 340 242, 378 216 C 414 190, 434 150, 456 122 C 478 94, 514 42, 558 28"
+            stroke="url(#wave-fil-grad)" stroke-width="2.6" stroke-opacity="0.78" stroke-linecap="round" fill="none" />
+      <path d="M 144 238 C 190 250, 222 222, 266 238 C 310 252, 348 222, 384 206 C 420 190, 438 134, 462 114 C 486 94, 518 52, 558 32"
+            stroke="url(#wave-fil-grad)" stroke-width="1.8" stroke-opacity="0.56" stroke-linecap="round" fill="none" />
+      <path d="M 150 234 C 196 232, 228 242, 272 230 C 316 218, 352 234, 390 212 C 424 192, 444 162, 466 130 C 488 98, 520 34, 556 26"
+            stroke="url(#wave-fil-grad)" stroke-width="1.3" stroke-opacity="0.38" stroke-linecap="round" fill="none" />
+      <path class="wave-pulse-1"
+            d="M 140 236 C 185 224, 215 248, 260 236 C 305 224, 340 242, 378 216 C 414 190, 434 150, 456 122 C 478 94, 514 42, 558 28"
+            stroke="#FFFFFF" stroke-width="3.2" stroke-opacity="0.72" stroke-linecap="round" fill="none" />
+      <path class="wave-pulse-3"
+            d="M 144 238 C 190 250, 222 222, 266 238 C 310 252, 348 222, 384 206 C 420 190, 438 134, 462 114 C 486 94, 518 52, 558 32"
+            stroke="url(#wave-fil-grad)" stroke-width="2.6" stroke-opacity="0.88" stroke-linecap="round" fill="none" />
+    </g>
   </g>
 </svg>
