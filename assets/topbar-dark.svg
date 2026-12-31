@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="56" viewBox="0 0 852 56" fill="none" role="img" aria-label="Selected Releases — 3 Tracks">
   <defs>
+    <pattern id="tb-frost-grain" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1" height="1" fill="#FFFFFF" fill-opacity="0.035" />
+      <rect x="2" y="2" width="1" height="1" fill="#FFFFFF" fill-opacity="0.028" />
+    </pattern>
     <clipPath id="tb-clip">
       <rect x="16" y="1" width="820" height="54" rx="17" />
     </clipPath>
@@ -8,9 +12,9 @@
       <rect x="246" y="8" width="360" height="40" rx="11" />
     </clipPath>
     <linearGradient id="tb-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.07" />
-      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.01" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
     </linearGradient>
     <linearGradient id="tb-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
@@ -78,9 +82,10 @@
 
   <!-- Outer Liquid Glass TopBar (flush with HeroCard x=16, w=820) -->
   <g clip-path="url(#tb-clip)">
-    <rect x="16" y="1" width="820" height="54" rx="17" fill="#0F1218" fill-opacity="0.86" />
+    <rect x="16" y="1" width="820" height="54" rx="17" fill="#141A24" fill-opacity="0.70" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-ambient)" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-sheen)" />
+    <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-grain)" />
   </g>
   <rect x="16.5" y="1.5" width="819" height="53" rx="16.5" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
 
@@ -124,7 +129,7 @@
     <!-- Volume track & thumb -->
     <rect x="714" y="26.5" width="56" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.18" />
     <rect x="714" y="26.5" width="40" height="3" rx="1.5" fill="#94A3B8" fill-opacity="0.85" />
-    <circle cx="754" cy="28" r="4.5" fill="#F1F5F9" stroke="#0F1218" stroke-opacity="0.35" stroke-width="0.8" />
+    <circle cx="754" cy="28" r="4.5" fill="#F1F5F9" stroke="#141A24" stroke-opacity="0.35" stroke-width="0.8" />
     <!-- Queue / Shelf icon -->
     <line x1="788" y1="23" x2="804" y2="23" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="28" x2="804" y2="28" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />

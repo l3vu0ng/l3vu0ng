@@ -7,6 +7,10 @@
     <clipPath id="sleeve-clip">
       <rect x="634" y="58" width="124" height="124" rx="14" />
     </clipPath>
+    <pattern id="hero-frost-grain" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1" height="1" fill="#0F172A" fill-opacity="0.025" />
+      <rect x="2" y="2" width="1" height="1" fill="#0F172A" fill-opacity="0.02" />
+    </pattern>
     <filter id="aurora-blur-back" filterUnits="userSpaceOnUse" x="-80" y="-60" width="1012" height="360">
       <feGaussianBlur stdDeviation="14" />
     </filter>
@@ -47,9 +51,9 @@
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.0" />
     </linearGradient>
     <linearGradient id="glass-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.40" />
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.20" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.46" />
     </linearGradient>
     <linearGradient id="glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
@@ -154,10 +158,11 @@
 
   <!-- LAYER 2: ULTRA-TRANSLUCENT APPLE LIQUID GLASS HEROCARD -->
   <g>
-    <rect x="16" y="18" width="820" height="204" rx="26" fill="#F8F9FB" fill-opacity="0.90" />
+    <rect x="16" y="18" width="820" height="204" rx="26" fill="#F2F6FB" fill-opacity="0.72" />
     <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#glass-sheen)" />
-    <!-- Subtle inner aurora refraction leaking through the glass -->
-    <g clip-path="url(#hero-clip)" opacity="0.22">
+    <rect x="16" y="18" width="820" height="204" rx="26" fill="url(#hero-frost-grain)" />
+    <!-- Subtle inner aurora refraction leaking through the frosted glass -->
+    <g clip-path="url(#hero-clip)" opacity="0.28">
       <ellipse cx="180" cy="40" rx="210" ry="90" fill="#10B981" filter="url(#aurora-blur-back)" />
       <ellipse cx="520" cy="210" rx="220" ry="85" fill="#3B82F6" filter="url(#aurora-blur-back)" />
       <ellipse cx="780" cy="44" rx="140" ry="80" fill="#F59E0B" filter="url(#aurora-blur-back)" />
