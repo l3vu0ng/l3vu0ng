@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="852" height="56" viewBox="0 0 852 56" fill="none" role="img" aria-label="Selected Releases — 3 Tracks">
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="72" viewBox="0 0 852 72" fill="none" role="img" aria-label="Selected Releases — 3 Tracks">
   <defs>
     <linearGradient id="tb-frost-bg" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#D7ECFE" />
@@ -14,7 +14,7 @@
       <rect x="16" y="1" width="820" height="54" rx="17" />
     </clipPath>
     <clipPath id="lcd-clip">
-      <rect x="246" y="8" width="360" height="40" rx="11" />
+      <rect x="246" y="24" width="360" height="40" rx="11" />
     </clipPath>
     <linearGradient id="tb-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
@@ -85,7 +85,8 @@
     </style>
   </defs>
 
-  <!-- Outer Liquid Glass TopBar (flush with HeroCard x=16, w=820) -->
+  <!-- Outer TopBar (16px transparent top offset to equalize spacing around social icons!) -->
+  <g transform="translate(0, 16)">
   <g clip-path="url(#tb-clip)">
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-bg)" fill-opacity="0.96" />
     <rect x="16" y="1" width="820" height="54" rx="17" fill="url(#tb-frost-grain)" />
@@ -104,12 +105,12 @@
 
   <!-- CENTER: Recessed Frosted LCD Capsule -->
   <g>
-    <g clip-path="url(#lcd-clip)">
-      <rect x="246" y="8" width="360" height="40" rx="11" fill="#0F172A" fill-opacity="0.045" />
-      <rect class="lcd-glint" x="246" y="8" width="80" height="40" fill="url(#tb-shimmer)" />
+    <g transform="translate(0, -16)" clip-path="url(#lcd-clip)">
+      <rect x="246" y="24" width="360" height="40" rx="11" fill="#0F172A" fill-opacity="0.045" />
+      <rect class="lcd-glint" x="246" y="24" width="80" height="40" fill="url(#tb-shimmer)" />
       <!-- Bottom hairline scrubber along inner edge of LCD -->
-      <rect x="246" y="45.8" width="360" height="2.2" fill="#0F172A" fill-opacity="0.10" />
-      <rect class="scrub-fill" x="246" y="45.8" width="168" height="2.2" fill="url(#tb-scrub-grad)" />
+      <rect x="246" y="61.8" width="360" height="2.2" fill="#0F172A" fill-opacity="0.10" />
+      <rect class="scrub-fill" x="246" y="61.8" width="168" height="2.2" fill="url(#tb-scrub-grad)" />
     </g>
     <rect x="246.5" y="8.5" width="359" height="39" rx="10.5" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1" />
 
@@ -137,5 +138,6 @@
     <line x1="788" y1="23" x2="804" y2="23" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="28" x2="804" y2="28" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />
     <line x1="788" y1="33" x2="799" y2="33" stroke="#475569" stroke-width="1.6" stroke-linecap="round" />
+  </g>
   </g>
 </svg>
